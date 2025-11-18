@@ -25,6 +25,13 @@ const angularApp = new AngularNodeAppEngine();
  */
 
 /**
+ * Server check
+ */
+app.use('/ping', (req, res) => {
+  return res.json({ pong: true });
+});
+
+/**
  * Serve static files from /browser
  */
 app.use(
